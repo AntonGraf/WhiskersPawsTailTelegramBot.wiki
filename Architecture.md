@@ -1,4 +1,4 @@
-![Схема структуры проекта](https://github.com/AntonGraf/WhiskersPawsTailTelegramBot/blob/feature_sergei_lupaev/docs/diagram.png)
+![Схема структуры проекта](https://github.com/AntonGraf/WhiskersPawsTailTelegramBot/blob/dev/docs/diagram.png?raw=true)
 
 
 
